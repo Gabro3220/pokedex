@@ -1,0 +1,79 @@
+.pokecard {
+  background: linear-gradient(145deg, #ffffff 0%, #f0f4f8 100%);
+  border-radius: 16px;
+  padding: 1.25rem 1.5rem;
+  text-align: left;
+  box-shadow: 0 8px 24px rgba(30, 60, 90, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pokecard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(30, 60, 90, 0.16);
+}
+
+.pokecard-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.pokecard-name {
+  text-transform: capitalize;
+  margin: 0;
+  font-size: 1.35rem;
+  color: #1a2f4a;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.pokecard-star {
+  font-size: 1.1rem;
+  line-height: 1;
+}
+
+.pokecard-fav-btn {
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  border: 2px solid #e0a800;
+  background: #fff8e1;
+  color: #8d6e00;
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.pokecard-fav-btn:hover {
+  background: #ffecb3;
+}
+
+.pokecard-fav-btn--active {
+  background: linear-gradient(135deg, #ffd54f 0%, #ffb300 100%);
+  color: #4a3500;
+  border-color: #ff8f00;
+}
+
+.pokecard-image {
+  display: block;
+  margin: 0 auto 1rem;
+  max-width: 120px;
+  height: auto;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.pokecard-stat {
+  margin: 0.35rem 0;
+  color: #37474f;
+  font-size: 0.95rem;
+}
+
+.pokecard-stat strong {
+  color: #263238;
+}
